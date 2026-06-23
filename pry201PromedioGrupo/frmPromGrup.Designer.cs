@@ -28,24 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmPromGrup));
             this.gbCargProm = new System.Windows.Forms.GroupBox();
-            this.gbPromMajor = new System.Windows.Forms.GroupBox();
-            this.lblGrupoA = new System.Windows.Forms.Label();
-            this.lblGrupoB = new System.Windows.Forms.Label();
-            this.txtGrupoA = new System.Windows.Forms.TextBox();
-            this.txtGrupoB = new System.Windows.Forms.TextBox();
-            this.btnAgregarA = new System.Windows.Forms.Button();
             this.btnAgregarB = new System.Windows.Forms.Button();
-            this.lstPromMax = new System.Windows.Forms.ListBox();
+            this.btnAgregarA = new System.Windows.Forms.Button();
+            this.txtGrupoB = new System.Windows.Forms.TextBox();
+            this.txtGrupoA = new System.Windows.Forms.TextBox();
+            this.lblGrupoB = new System.Windows.Forms.Label();
+            this.lblGrupoA = new System.Windows.Forms.Label();
+            this.gbPromMajor = new System.Windows.Forms.GroupBox();
             this.btnRevisar = new System.Windows.Forms.Button();
-            this.btnCargar = new System.Windows.Forms.Button();
+            this.lstPromMax = new System.Windows.Forms.ListBox();
             this.gbCargProm.SuspendLayout();
             this.gbPromMajor.SuspendLayout();
             this.SuspendLayout();
             // 
             // gbCargProm
             // 
-            this.gbCargProm.Controls.Add(this.btnCargar);
             this.gbCargProm.Controls.Add(this.btnAgregarB);
             this.gbCargProm.Controls.Add(this.btnAgregarA);
             this.gbCargProm.Controls.Add(this.txtGrupoB);
@@ -59,48 +58,15 @@
             this.gbCargProm.TabStop = false;
             this.gbCargProm.Text = "Cargar Promedios";
             // 
-            // gbPromMajor
+            // btnAgregarB
             // 
-            this.gbPromMajor.Controls.Add(this.btnRevisar);
-            this.gbPromMajor.Controls.Add(this.lstPromMax);
-            this.gbPromMajor.Location = new System.Drawing.Point(36, 192);
-            this.gbPromMajor.Name = "gbPromMajor";
-            this.gbPromMajor.Size = new System.Drawing.Size(385, 228);
-            this.gbPromMajor.TabIndex = 1;
-            this.gbPromMajor.TabStop = false;
-            this.gbPromMajor.Text = "Promedios Mas Altos";
-            // 
-            // lblGrupoA
-            // 
-            this.lblGrupoA.AutoSize = true;
-            this.lblGrupoA.Location = new System.Drawing.Point(35, 38);
-            this.lblGrupoA.Name = "lblGrupoA";
-            this.lblGrupoA.Size = new System.Drawing.Size(46, 13);
-            this.lblGrupoA.TabIndex = 0;
-            this.lblGrupoA.Text = "Grupo A";
-            // 
-            // lblGrupoB
-            // 
-            this.lblGrupoB.AutoSize = true;
-            this.lblGrupoB.Location = new System.Drawing.Point(35, 74);
-            this.lblGrupoB.Name = "lblGrupoB";
-            this.lblGrupoB.Size = new System.Drawing.Size(46, 13);
-            this.lblGrupoB.TabIndex = 1;
-            this.lblGrupoB.Text = "Grupo B";
-            // 
-            // txtGrupoA
-            // 
-            this.txtGrupoA.Location = new System.Drawing.Point(120, 35);
-            this.txtGrupoA.Name = "txtGrupoA";
-            this.txtGrupoA.Size = new System.Drawing.Size(100, 20);
-            this.txtGrupoA.TabIndex = 2;
-            // 
-            // txtGrupoB
-            // 
-            this.txtGrupoB.Location = new System.Drawing.Point(120, 67);
-            this.txtGrupoB.Name = "txtGrupoB";
-            this.txtGrupoB.Size = new System.Drawing.Size(100, 20);
-            this.txtGrupoB.TabIndex = 3;
+            this.btnAgregarB.Location = new System.Drawing.Point(264, 69);
+            this.btnAgregarB.Name = "btnAgregarB";
+            this.btnAgregarB.Size = new System.Drawing.Size(98, 23);
+            this.btnAgregarB.TabIndex = 5;
+            this.btnAgregarB.Text = "Agregar";
+            this.btnAgregarB.UseVisualStyleBackColor = true;
+            this.btnAgregarB.Click += new System.EventHandler(this.btnAgregarB_Click);
             // 
             // btnAgregarA
             // 
@@ -112,23 +78,48 @@
             this.btnAgregarA.UseVisualStyleBackColor = true;
             this.btnAgregarA.Click += new System.EventHandler(this.btnAgregarA_Click);
             // 
-            // btnAgregarB
+            // txtGrupoB
             // 
-            this.btnAgregarB.Location = new System.Drawing.Point(264, 69);
-            this.btnAgregarB.Name = "btnAgregarB";
-            this.btnAgregarB.Size = new System.Drawing.Size(98, 23);
-            this.btnAgregarB.TabIndex = 5;
-            this.btnAgregarB.Text = "Agregar";
-            this.btnAgregarB.UseVisualStyleBackColor = true;
-            this.btnAgregarB.Click += new System.EventHandler(this.btnAgregarB_Click);
+            this.txtGrupoB.Location = new System.Drawing.Point(120, 67);
+            this.txtGrupoB.Name = "txtGrupoB";
+            this.txtGrupoB.Size = new System.Drawing.Size(100, 20);
+            this.txtGrupoB.TabIndex = 3;
             // 
-            // lstPromMax
+            // txtGrupoA
             // 
-            this.lstPromMax.FormattingEnabled = true;
-            this.lstPromMax.Location = new System.Drawing.Point(38, 31);
-            this.lstPromMax.Name = "lstPromMax";
-            this.lstPromMax.Size = new System.Drawing.Size(324, 95);
-            this.lstPromMax.TabIndex = 0;
+            this.txtGrupoA.Location = new System.Drawing.Point(120, 35);
+            this.txtGrupoA.Name = "txtGrupoA";
+            this.txtGrupoA.Size = new System.Drawing.Size(100, 20);
+            this.txtGrupoA.TabIndex = 2;
+            // 
+            // lblGrupoB
+            // 
+            this.lblGrupoB.AutoSize = true;
+            this.lblGrupoB.Location = new System.Drawing.Point(35, 74);
+            this.lblGrupoB.Name = "lblGrupoB";
+            this.lblGrupoB.Size = new System.Drawing.Size(46, 13);
+            this.lblGrupoB.TabIndex = 1;
+            this.lblGrupoB.Text = "Grupo B";
+            // 
+            // lblGrupoA
+            // 
+            this.lblGrupoA.AutoSize = true;
+            this.lblGrupoA.Location = new System.Drawing.Point(35, 38);
+            this.lblGrupoA.Name = "lblGrupoA";
+            this.lblGrupoA.Size = new System.Drawing.Size(46, 13);
+            this.lblGrupoA.TabIndex = 0;
+            this.lblGrupoA.Text = "Grupo A";
+            // 
+            // gbPromMajor
+            // 
+            this.gbPromMajor.Controls.Add(this.btnRevisar);
+            this.gbPromMajor.Controls.Add(this.lstPromMax);
+            this.gbPromMajor.Location = new System.Drawing.Point(36, 192);
+            this.gbPromMajor.Name = "gbPromMajor";
+            this.gbPromMajor.Size = new System.Drawing.Size(385, 228);
+            this.gbPromMajor.TabIndex = 1;
+            this.gbPromMajor.TabStop = false;
+            this.gbPromMajor.Text = "Promedios Mas Altos";
             // 
             // btnRevisar
             // 
@@ -138,15 +129,15 @@
             this.btnRevisar.TabIndex = 1;
             this.btnRevisar.Text = "Revisar";
             this.btnRevisar.UseVisualStyleBackColor = true;
+            this.btnRevisar.Click += new System.EventHandler(this.btnRevisar_Click);
             // 
-            // btnCargar
+            // lstPromMax
             // 
-            this.btnCargar.Location = new System.Drawing.Point(120, 102);
-            this.btnCargar.Name = "btnCargar";
-            this.btnCargar.Size = new System.Drawing.Size(146, 23);
-            this.btnCargar.TabIndex = 2;
-            this.btnCargar.Text = "Cargar";
-            this.btnCargar.UseVisualStyleBackColor = true;
+            this.lstPromMax.FormattingEnabled = true;
+            this.lstPromMax.Location = new System.Drawing.Point(38, 31);
+            this.lstPromMax.Name = "lstPromMax";
+            this.lstPromMax.Size = new System.Drawing.Size(324, 95);
+            this.lstPromMax.TabIndex = 0;
             // 
             // frmPromGrup
             // 
@@ -155,6 +146,7 @@
             this.ClientSize = new System.Drawing.Size(535, 450);
             this.Controls.Add(this.gbPromMajor);
             this.Controls.Add(this.gbCargProm);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "frmPromGrup";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Principal";
@@ -178,7 +170,6 @@
         private System.Windows.Forms.Button btnAgregarA;
         private System.Windows.Forms.Button btnRevisar;
         private System.Windows.Forms.ListBox lstPromMax;
-        private System.Windows.Forms.Button btnCargar;
     }
 }
 
